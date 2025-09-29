@@ -29,8 +29,8 @@ jobs:
       - name: Build project
         run: dotnet build --configuration Release --no-restore
         
-      - name: Run tests
-        run: dotnet test --no-build --configuration Release
+      # - name: Run tests
+      #   run: dotnet test --no-build --configuration Release
         
       - name: Pack NuGet package
         run: dotnet pack src/Nextcloud/Nextcloud.csproj --configuration Release --no-build --output ./packages

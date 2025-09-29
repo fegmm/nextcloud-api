@@ -53,7 +53,7 @@ public record User
     public required string Manager { get; init; }
 
     [JsonPropertyName("notify_email ")]
-    public string NotifyEmail { get; init; }
+    public string? NotifyEmail { get; init; }
 
     [JsonPropertyName("organisation")]
     public required string Organisation { get; init; }

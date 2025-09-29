@@ -1,5 +1,5 @@
 FROM nextcloud:latest
-ENV SQLITE_DATABASE="data.sqlite"
+ENV SQLITE_DATABASE=nextcloud-sqlite
 ENV NEXTCLOUD_ADMIN_USER=admin
 ENV NEXTCLOUD_ADMIN_PASSWORD=StrongPassword123!
 

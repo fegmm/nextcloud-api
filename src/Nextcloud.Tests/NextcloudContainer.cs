@@ -66,7 +66,7 @@ public class NextcloudContainer : IAsyncDisposable
             .WithImage("nextcloud-test:latest")
             .WithPortBinding(port, 80)
             .WithNetwork(network)
-            .WithWaitStrategy(Wait.ForUnixContainer().UntilPortIsAvailable(80))
+            .WithWaitStrategy(Wait.ForUnixContainer().UntilInternalTcpPortIsAvailable(80))
             .Build();
 
         await container.StartAsync();
