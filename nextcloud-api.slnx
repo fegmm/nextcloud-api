@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/Nextcloud.Tests/Nextcloud.Tests.csproj" />
+  <Project Path="src/Nextcloud/Nextcloud.csproj" />
+</Solution>
